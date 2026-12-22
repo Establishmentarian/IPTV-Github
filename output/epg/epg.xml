@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261222031857 +0800">
+<tv date="20261222174249 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -12318,28 +12318,28 @@
 	<programme channel="海南卫视" start="20261221225000 +0800" stop="20261221232000 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261221232000 +0800" stop="20261222002000 +0800">
+	<programme channel="海南卫视" start="20261221232000 +0800" stop="20261222000000 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
-	<programme channel="海南卫视" start="20261222002000 +0800" stop="20261222023500 +0800">
+	<programme channel="海南卫视" start="20261222000000 +0800" stop="20261222002300 +0800">
+		<title lang="zh">开始</title>
+	</programme>
+	<programme channel="海南卫视" start="20261222002300 +0800" stop="20261222023800 +0800">
 		<title lang="zh">凌晨剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261222002000 +0800" stop="20261222023500 +0800">
-		<title lang="zh">凌晨剧场</title>
-	</programme>
-	<programme channel="海南卫视" start="20261222023500 +0800" stop="20261222033000 +0800">
+	<programme channel="海南卫视" start="20261222023800 +0800" stop="20261222033000 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
 	<programme channel="海南卫视" start="20261222033000 +0800" stop="20261222042000 +0800">
 		<title lang="zh">特别节目</title>
 	</programme>
-	<programme channel="海南卫视" start="20261222042000 +0800" stop="20261222045600 +0800">
+	<programme channel="海南卫视" start="20261222042000 +0800" stop="20261222045900 +0800">
 		<title lang="zh">动漫剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261222045600 +0800" stop="20261222062500 +0800">
+	<programme channel="海南卫视" start="20261222045900 +0800" stop="20261222062800 +0800">
 		<title lang="zh">凌晨剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261222062500 +0800" stop="20261222070000 +0800">
+	<programme channel="海南卫视" start="20261222062800 +0800" stop="20261222070000 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
 	<programme channel="海南卫视" start="20261222070000 +0800" stop="20261222070100 +0800">
@@ -12347,6 +12347,9 @@
 	</programme>
 	<programme channel="海南卫视" start="20261222070100 +0800" stop="20261222073300 +0800">
 		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261222073300 +0800" stop="20261222175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261222073300 +0800" stop="20261222175800 +0800">
 		<title lang="zh">阳光剧场</title>
@@ -12387,14 +12390,14 @@
 	<programme channel="海南卫视" start="20261223010000 +0800" stop="20261223070000 +0800">
 		<title lang="zh">停机检修</title>
 	</programme>
-	<programme channel="海南卫视" start="20261223010000 +0800" stop="20261223070000 +0800">
-		<title lang="zh">停机检修</title>
-	</programme>
 	<programme channel="海南卫视" start="20261223070000 +0800" stop="20261223070100 +0800">
 		<title lang="zh">中华人民共和国国歌</title>
 	</programme>
 	<programme channel="海南卫视" start="20261223070100 +0800" stop="20261223073300 +0800">
 		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261223073300 +0800" stop="20261223175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261223073300 +0800" stop="20261223175800 +0800">
 		<title lang="zh">阳光剧场</title>
@@ -12431,5 +12434,32 @@
 	</programme>
 	<programme channel="海南卫视" start="20261224002000 +0800" stop="20261224023500 +0800">
 		<title lang="zh">凌晨剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224023500 +0800" stop="20261224030000 +0800">
+		<title lang="zh">潮起海之南</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224030000 +0800" stop="20261224035000 +0800">
+		<title lang="zh">卫视高尔夫</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224035000 +0800" stop="20261224042000 +0800">
+		<title lang="zh">视界</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224042000 +0800" stop="20261224045600 +0800">
+		<title lang="zh">动漫剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224045600 +0800" stop="20261224062500 +0800">
+		<title lang="zh">凌晨剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224062500 +0800" stop="20261224070000 +0800">
+		<title lang="zh">潮起海之南</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224070000 +0800" stop="20261224070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224070100 +0800" stop="20261224073300 +0800">
+		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261224073300 +0800" stop="20261224175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 </tv>
